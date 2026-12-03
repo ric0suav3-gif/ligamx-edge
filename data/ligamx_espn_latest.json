@@ -1,7 +1,7 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-02T18:11:01.322483+00:00",
-  "todayMexico": "2026-12-02",
+  "generatedAt": "2026-12-03T15:50:53.563223+00:00",
+  "todayMexico": "2026-12-03",
   "matches": [
     {
       "id": "401876996",
@@ -3279,6 +3279,35 @@
         "Offsides": 0,
         "Cards": 2
       }
+    },
+    {
+      "id": "401931984",
+      "date": "2026-12-02",
+      "kickoff": "2026-12-03T02:00Z",
+      "home": {
+        "name": "Toluca",
+        "Goals": 2,
+        "Shots": 16,
+        "Shots on Target": 6,
+        "Corners": 3,
+        "Fouls": 24,
+        "Yellow": 5,
+        "Red": 0,
+        "Offsides": 1,
+        "Cards": 5
+      },
+      "away": {
+        "name": "Cruz Azul",
+        "Goals": 1,
+        "Shots": 20,
+        "Shots on Target": 2,
+        "Corners": 1,
+        "Fouls": 11,
+        "Yellow": 3,
+        "Red": 0,
+        "Offsides": 1,
+        "Cards": 3
+      }
     }
   ],
   "grades": [
@@ -3499,11 +3528,6 @@
   },
   "fixtures": [
     {
-      "kickoff": "2026-12-03T02:00Z",
-      "home": "Toluca",
-      "away": "Cruz Azul"
-    },
-    {
       "kickoff": "2026-12-04T03:00Z",
       "home": "Monterrey",
       "away": "Guadalajara"
@@ -3520,10 +3544,10 @@
     }
   ],
   "stakes": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "format": "Apertura 2026: 17 jornadas, top 8 directo a cuartos, sin play-in",
     "sims": 20000,
-    "remaining_fixtures": 4,
+    "remaining_fixtures": 3,
     "k_goals": 0.06,
     "leverage_full": 0.35,
     "teams": {
@@ -3547,13 +3571,13 @@
         "p_top8_if_loss": 1.0,
         "leverage": 0.0,
         "motivation": 0.0,
-        "next": "@ Toluca"
+        "next": "vs Toluca"
       },
       "América": {
         "pts": 30,
         "gp": 17,
         "p_top8": 1.0,
-        "p_top4": 0.9133,
+        "p_top4": 0.979,
         "p_top8_if_win": null,
         "p_top8_if_loss": null,
         "leverage": 0.0,
@@ -3564,7 +3588,7 @@
         "pts": 28,
         "gp": 17,
         "p_top8": 1.0,
-        "p_top4": 0.0299,
+        "p_top4": 0.0832,
         "p_top8_if_win": null,
         "p_top8_if_loss": null,
         "leverage": 0.0,
@@ -3575,18 +3599,18 @@
         "pts": 27,
         "gp": 17,
         "p_top8": 1.0,
-        "p_top4": 0.5962,
+        "p_top4": 0.2907,
         "p_top8_if_win": 1.0,
         "p_top8_if_loss": 1.0,
         "leverage": 0.0,
         "motivation": 0.0,
-        "next": "vs Cruz Azul"
+        "next": "@ Cruz Azul"
       },
       "Monterrey": {
         "pts": 27,
         "gp": 17,
         "p_top8": 1.0,
-        "p_top4": 0.4606,
+        "p_top4": 0.6471,
         "p_top8_if_win": 1.0,
         "p_top8_if_loss": 1.0,
         "leverage": 0.0,
