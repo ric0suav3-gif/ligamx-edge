@@ -1,7 +1,7 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-07T04:12:48.343966+00:00",
-  "todayMexico": "2026-12-06",
+  "generatedAt": "2026-12-08T02:56:25.070695+00:00",
+  "todayMexico": "2026-12-07",
   "matches": [
     {
       "id": "401876996",
@@ -3366,6 +3366,35 @@
         "Offsides": 2,
         "Cards": 2
       }
+    },
+    {
+      "id": "401931987",
+      "date": "2026-12-06",
+      "kickoff": "2026-12-07T02:07Z",
+      "home": {
+        "name": "Guadalajara",
+        "Goals": 1,
+        "Shots": 16,
+        "Shots on Target": 4,
+        "Corners": 7,
+        "Fouls": 17,
+        "Yellow": 3,
+        "Red": 0,
+        "Offsides": 3,
+        "Cards": 3
+      },
+      "away": {
+        "name": "Monterrey",
+        "Goals": 1,
+        "Shots": 6,
+        "Shots on Target": 1,
+        "Corners": 2,
+        "Fouls": 13,
+        "Yellow": 4,
+        "Red": 1,
+        "Offsides": 3,
+        "Cards": 5
+      }
     }
   ],
   "grades": [
@@ -3586,16 +3615,21 @@
   },
   "fixtures": [
     {
-      "kickoff": "2026-12-07T02:07Z",
+      "kickoff": "2026-12-11T02:00Z",
+      "home": "Cruz Azul",
+      "away": "Guadalajara"
+    },
+    {
+      "kickoff": "2026-12-14T02:07Z",
       "home": "Guadalajara",
-      "away": "Monterrey"
+      "away": "Cruz Azul"
     }
   ],
   "stakes": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "format": "Apertura 2026: 17 jornadas, top 8 directo a cuartos, sin play-in",
     "sims": 20000,
-    "remaining_fixtures": 1,
+    "remaining_fixtures": 2,
     "k_goals": 0.06,
     "leverage_full": 0.35,
     "teams": {
@@ -3608,18 +3642,18 @@
         "p_top8_if_loss": 1.0,
         "leverage": 0.0,
         "motivation": 0.0,
-        "next": "vs Monterrey"
+        "next": "@ Cruz Azul"
       },
       "Cruz Azul": {
         "pts": 32,
         "gp": 17,
         "p_top8": 1.0,
         "p_top4": 1.0,
-        "p_top8_if_win": null,
-        "p_top8_if_loss": null,
+        "p_top8_if_win": 1.0,
+        "p_top8_if_loss": 1.0,
         "leverage": 0.0,
         "motivation": 0.0,
-        "next": null
+        "next": "vs Guadalajara"
       },
       "América": {
         "pts": 30,
@@ -3636,7 +3670,7 @@
         "pts": 28,
         "gp": 17,
         "p_top8": 1.0,
-        "p_top4": 0.4655,
+        "p_top4": 1.0,
         "p_top8_if_win": null,
         "p_top8_if_loss": null,
         "leverage": 0.0,
@@ -3658,12 +3692,12 @@
         "pts": 27,
         "gp": 17,
         "p_top8": 1.0,
-        "p_top4": 0.5345,
-        "p_top8_if_win": 1.0,
-        "p_top8_if_loss": 1.0,
+        "p_top4": 0.0,
+        "p_top8_if_win": null,
+        "p_top8_if_loss": null,
         "leverage": 0.0,
         "motivation": 0.0,
-        "next": "@ Guadalajara"
+        "next": null
       },
       "León": {
         "pts": 26,
