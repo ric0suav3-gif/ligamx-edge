@@ -1,7 +1,7 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-10T11:15:06.647914+00:00",
-  "todayMexico": "2026-12-10",
+  "generatedAt": "2026-12-11T06:34:08.003758+00:00",
+  "todayMexico": "2026-12-11",
   "matches": [
     {
       "id": "401876996",
@@ -3395,6 +3395,35 @@
         "Offsides": 3,
         "Cards": 5
       }
+    },
+    {
+      "id": "401938871",
+      "date": "2026-12-10",
+      "kickoff": "2026-12-11T02:00Z",
+      "home": {
+        "name": "Cruz Azul",
+        "Goals": 2,
+        "Shots": 21,
+        "Shots on Target": 8,
+        "Corners": 8,
+        "Fouls": 12,
+        "Yellow": 1,
+        "Red": 0,
+        "Offsides": 1,
+        "Cards": 1
+      },
+      "away": {
+        "name": "Guadalajara",
+        "Goals": 1,
+        "Shots": 6,
+        "Shots on Target": 3,
+        "Corners": 2,
+        "Fouls": 13,
+        "Yellow": 3,
+        "Red": 1,
+        "Offsides": 3,
+        "Cards": 4
+      }
     }
   ],
   "grades": [
@@ -3615,21 +3644,16 @@
   },
   "fixtures": [
     {
-      "kickoff": "2026-12-11T02:00Z",
-      "home": "Cruz Azul",
-      "away": "Guadalajara"
-    },
-    {
       "kickoff": "2026-12-14T02:07Z",
       "home": "Guadalajara",
       "away": "Cruz Azul"
     }
   ],
   "stakes": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "format": "Apertura 2026: 17 jornadas, top 8 directo a cuartos, sin play-in",
     "sims": 20000,
-    "remaining_fixtures": 2,
+    "remaining_fixtures": 1,
     "k_goals": 0.06,
     "leverage_full": 0.35,
     "teams": {
@@ -3642,7 +3666,7 @@
         "p_top8_if_loss": 1.0,
         "leverage": 0.0,
         "motivation": 0.0,
-        "next": "@ Cruz Azul"
+        "next": "vs Cruz Azul"
       },
       "Cruz Azul": {
         "pts": 32,
@@ -3653,7 +3677,7 @@
         "p_top8_if_loss": 1.0,
         "leverage": 0.0,
         "motivation": 0.0,
-        "next": "vs Guadalajara"
+        "next": "@ Guadalajara"
       },
       "América": {
         "pts": 30,
