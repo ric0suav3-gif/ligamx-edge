@@ -1,7 +1,7 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-13T05:11:35.910167+00:00",
-  "todayMexico": "2026-12-12",
+  "generatedAt": "2026-12-13T06:36:20.403337+00:00",
+  "todayMexico": "2026-12-13",
   "matches": [
     {
       "id": "401876996",
@@ -3650,7 +3650,7 @@
     }
   ],
   "stakes": {
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "format": "Apertura 2026: 17 jornadas, top 8 directo a cuartos, sin play-in",
     "sims": 20000,
     "remaining_fixtures": 1,
