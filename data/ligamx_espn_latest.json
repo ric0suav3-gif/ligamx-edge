@@ -1,7 +1,7 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-14T04:21:54.837382+00:00",
-  "todayMexico": "2026-12-13",
+  "generatedAt": "2026-12-14T06:44:13.612687+00:00",
+  "todayMexico": "2026-12-14",
   "matches": [
     {
       "id": "401876996",
@@ -3424,6 +3424,35 @@
         "Offsides": 3,
         "Cards": 4
       }
+    },
+    {
+      "id": "401938872",
+      "date": "2026-12-13",
+      "kickoff": "2026-12-14T02:07Z",
+      "home": {
+        "name": "Guadalajara",
+        "Goals": 2,
+        "Shots": 29,
+        "Shots on Target": 10,
+        "Corners": 11,
+        "Fouls": 18,
+        "Yellow": 2,
+        "Red": 0,
+        "Offsides": 2,
+        "Cards": 2
+      },
+      "away": {
+        "name": "Cruz Azul",
+        "Goals": 1,
+        "Shots": 20,
+        "Shots on Target": 4,
+        "Corners": 4,
+        "Fouls": 17,
+        "Yellow": 4,
+        "Red": 0,
+        "Offsides": 3,
+        "Cards": 4
+      }
     }
   ],
   "grades": [
@@ -3644,7 +3673,7 @@
   },
   "fixtures": [],
   "stakes": {
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-14",
     "format": "Apertura 2026: 17 jornadas, top 8 directo a cuartos, sin play-in",
     "sims": 20000,
     "remaining_fixtures": 0,
